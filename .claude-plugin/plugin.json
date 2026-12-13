@@ -1,0 +1,9 @@
+{
+  "name": "social-card",
+  "version": "0.1.0",
+  "description": "Renders OG images and social carousels to PNG from JSON or CSV, without a browser.",
+  "author": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/social-card-skill",
+  "repository": "https://github.com/NHTanvir/social-card-skill",
+  "license": "MIT"
+}

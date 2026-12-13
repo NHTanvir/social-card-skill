@@ -1,0 +1,7 @@
+{
+  "name": "social-card-skill",
+  "owner": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "plugins": [
+    { "name": "social-card", "source": "./", "description": "Renders OG images and social carousels to PNG from JSON or CSV, without a browser.", "version": "0.1.0" }
+  ]
+}
