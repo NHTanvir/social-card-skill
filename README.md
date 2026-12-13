@@ -50,7 +50,8 @@ Long text gets smaller step by step. What still does not fit, or can't be drawn,
 ```
 $ npx github:NHTanvir/social-card-skill lint cards.json
 error: cards[0].title (og): no font has "🚀" (U+1F680), remove it or add a font with --font FILE
-2 image(s) checked: 1 error(s), 0 warning(s)
+error: cards[1].value (og): does not fit the layout stat, also not in the smallest size (33 characters), shorten it
+2 image(s) checked: 2 error(s), 0 warning(s)
 ```
 
 ## Reference
