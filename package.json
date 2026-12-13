@@ -1,0 +1,56 @@
+{
+  "name": "social-card-skill",
+  "version": "0.1.0",
+  "description": "social-card-skill is a TypeScript skill and CLI that renders OG images and social carousels to PNG without a browser.",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "ai-agents",
+    "social-media",
+    "og-image",
+    "open-graph",
+    "social-cards",
+    "carousel",
+    "linkedin-carousel",
+    "instagram",
+    "satori",
+    "resvg",
+    "xiaohongshu",
+    "skill-md",
+    "typescript"
+  ],
+  "homepage": "https://github.com/NHTanvir/social-card-skill",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NHTanvir/social-card-skill.git"
+  },
+  "license": "MIT",
+  "author": "NHTanvir",
+  "type": "module",
+  "bin": {
+    "social-card-skill": "dist/social-card.mjs"
+  },
+  "files": [
+    "dist/social-card.mjs",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "esbuild src/cli.ts --bundle --packages=external --platform=node --format=esm --target=node22 --legal-comments=inline --outfile=dist/social-card.mjs",
+    "typecheck": "tsc",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "check": "npm run -s typecheck && npm run -s build && npm test"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "satori": "^0.65.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}
