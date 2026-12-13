@@ -1,0 +1,65 @@
+{
+  "theme": "paper",
+  "presets": [
+    "og",
+    "portrait"
+  ],
+  "footer": "example.com/blog",
+  "cards": [
+    {
+      "layout": "headline",
+      "name": "headline",
+      "kicker": "Guide",
+      "title": "How we cut our build time from 14 minutes to 3",
+      "subtitle": "Four changes, in the order in which we would make them again."
+    },
+    {
+      "layout": "quote",
+      "name": "quote",
+      "theme": "ink",
+      "quote": "We stopped guessing which test was slow and started reading the report.",
+      "author": "Mara Lind",
+      "role": "Build engineer"
+    },
+    {
+      "layout": "stat",
+      "name": "stat",
+      "theme": "grape",
+      "kicker": "Result",
+      "value": "79%",
+      "label": "less waiting for every pull request",
+      "note": "Median of 412 builds before and after the change."
+    },
+    {
+      "layout": "list",
+      "name": "list",
+      "theme": "mint",
+      "kicker": "Checklist",
+      "title": "Try these four things first",
+      "items": [
+        "Cache dependencies by lock file",
+        "Run the slowest test file on its own machine",
+        "Build only the packages that changed",
+        "Delete the steps nobody reads"
+      ]
+    },
+    {
+      "layout": "photo",
+      "name": "photo",
+      "theme": "ink",
+      "kicker": "Field notes",
+      "title": "What a week without alerts taught us",
+      "image": "img/hills.png"
+    },
+    {
+      "layout": "split",
+      "name": "split",
+      "theme": "mint",
+      "kicker": "New",
+      "title": "See every slow build on one page",
+      "subtitle": "The dashboard now groups runs by cause.",
+      "image": "img/app.png",
+      "crop": "top"
+    }
+  ]
+}
